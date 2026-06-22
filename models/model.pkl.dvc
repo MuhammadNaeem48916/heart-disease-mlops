@@ -1,0 +1,6 @@
+outs:
+- md5: 58d615ea05dc67c6be67d5171e1651a0
+  size: 137959
+  isexec: true
+  hash: md5
+  path: model.pkl
