@@ -1,0 +1,6 @@
+outs:
+- md5: 9bd40cdf06a51ed4518172d52823465d
+  size: 11024
+  isexec: true
+  hash: md5
+  path: heart.csv
